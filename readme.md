@@ -1,70 +1,105 @@
-# 🧩 Desafio Técnico — Catálogo Interativo
+🧩 Desafio Técnico — Catálogo Interativo
+🎬 Contexto
 
-## 🎬 Contexto  
-Você deverá desenvolver uma aplicação que permita aos usuários explorar um catálogo de itens com informações detalhadas e integração com mapa.  
+Você deverá desenvolver uma aplicação que permita aos usuários explorar um catálogo interativo de itens, com informações detalhadas e integração com mapa ou local de disponibilidade.
 
-O **tema é livre**, podendo ser:  
-- 🎮 Jogos  
-- 🎥 Filmes  
-- 📺 Séries  
-- 🍥 Animes  
+O tema é livre, podendo ser:
 
-O objetivo é que o usuário consiga visualizar uma **lista de itens**, acessar os **detalhes** de cada um e descobrir **onde estão disponíveis** — por exemplo, em lojas, cinemas, streamings, eventos, etc.  
-Ao selecionar um local, o sistema deve mostrar sua **localização em um mapa interativo**.
+🎮 Jogos
 
----
+🎥 Filmes
 
-## 🎯 Objetivo
+📺 Séries
+
+🍥 Animes
+
+O objetivo é que o usuário consiga visualizar uma lista de itens, acessar os detalhes de cada um e descobrir onde estão disponíveis — o que pode variar conforme o tema:
+
+Tema	Exemplo de “locais disponíveis”
+🎮 Jogos	Lojas físicas ou plataformas (Steam, PS Store, Xbox, etc.)
+🎥 Filmes	Cinemas, streamings, locadoras
+📺 Séries	Plataformas de streaming
+🍥 Animes	Serviços de streaming ou eventos/animeshows
+
+👉 Se o item estiver disponível em plataformas online (como Netflix ou Steam), o mapa pode ser substituído por links e informações contextuais.
+👉 Se houver locais físicos (como cinemas, lojas, eventos), o sistema deve exibir um mapa interativo com a localização.
+
+🎯 Objetivo
+
 Criar uma aplicação composta por:
-1. **Frontend (React + TypeScript)** — responsável pela interface do usuário.  
-2. **API** — responsável por fornecer os dados dos itens e dos locais disponíveis.  
-3. **Banco de dados** — armazenando os dados usados pela aplicação.
 
-O desenvolvedor tem liberdade total para escolher o backend, o banco de dados e a arquitetura da solução.
+Frontend (React + TypeScript) — responsável pela interface do usuário.
 
----
+API — responsável por fornecer os dados dos itens e dos locais disponíveis.
 
-## ⚙️ Requisitos
-- O **frontend deve ser desenvolvido em React com TypeScript**.  
-- O **backend e o banco de dados** podem ser implementados com a tecnologia de sua preferência.  
-- Deve existir uma **página inicial** com a listagem dos itens.  
-- Ao clicar em um item, deve ser exibida uma **página de detalhes**, contendo:
-  - informações sobre o item (nome, descrição, imagem, etc.);
-  - os **locais** onde está disponível.  
-- Ao selecionar um local, deve ser exibido um **mapa interativo** mostrando sua localização.  
-- Deve existir uma **área de identificação** do projeto (nome ou logotipo).  
+Banco de dados — armazenando os dados usados pela aplicação.
 
-As demais funcionalidades (como cadastro, edição ou exclusão) são **opcionais**.
+Você tem liberdade total para definir a arquitetura e as tecnologias do backend e banco.
 
----
+⚙️ Requisitos
 
-## 🗺️ Mapa
-O mapa pode ser implementado de qualquer forma.  
-Sugestões:
-- **Leaflet + OpenStreetMap** *(sem necessidade de chave de API)*  
-- **Google Maps API** *(caso prefira)*  
+O frontend deve ser desenvolvido em React com TypeScript.
 
----
+O backend e o banco de dados podem usar qualquer tecnologia.
 
-## 🚀 Deploy
-O deploy é **opcional**, mas será considerado um diferencial.  
-Você pode escolher qualquer forma de disponibilizar o projeto, como:
-- Hospedar a **API** e o **frontend** em serviços gratuitos (Render, Railway, Vercel, Netlify, etc.);
-- Utilizar **Docker** para rodar localmente;
-- Fornecer uma **URL de demonstração** (se disponível).
+Deve existir uma página inicial com a listagem dos itens.
 
-Caso opte por fazer o deploy, inclua breves instruções no README sobre:
-- Onde está hospedado;
-- Como acessar (URLs ou credenciais, se necessário).
+Ao clicar em um item, deve ser exibida uma página de detalhes, contendo:
 
-## 🧪 Entregáveis
-- Código completo do **frontend** e **backend**;  
-- Arquivo ou script para criação/população do banco de dados (se aplicável).  
+Informações sobre o item (nome, descrição, imagem, etc.);
 
-## 💡 Observações
-- Você tem liberdade total para definir o tema, tecnologias e arquitetura.  
-- O foco é **qualidade de código, organização e clareza na solução**.  
-- O projeto deve rodar localmente ou estar disponível online.  
-- Sinta-se à vontade para mostrar o seu estilo e experiência!
+Os locais ou plataformas onde está disponível;
 
-Boa sorte e bom desenvolvimento! 🚀
+Quando aplicável, um mapa interativo mostrando o local físico.
+
+Deve existir uma área de identificação do projeto (nome ou logotipo).
+
+Funcionalidades extras (cadastro, edição, etc.) são opcionais.
+
+🗺️ Localização / Disponibilidade
+
+A forma de exibir o “local” deve se adaptar ao tema escolhido:
+
+Mapas físicos (quando fizer sentido):
+
+Pode ser implementado com Leaflet + OpenStreetMap (sem chave de API)
+
+Ou Google Maps API, se preferir.
+
+Disponibilidade online (streamings, plataformas, etc.):
+
+Exiba links clicáveis, ícones de serviços ou informações de acesso.
+
+🚀 Deploy (Opcional, mas diferencial)
+
+Você pode publicar o projeto em qualquer serviço gratuito:
+
+Frontend: Vercel, Netlify, etc.
+
+Backend: Render, Railway, Fly.io, etc.
+
+Ou usar Docker para rodar localmente.
+
+Inclua no README:
+
+Onde o projeto está hospedado;
+
+Como acessar (URLs e instruções).
+
+🧪 Entregáveis
+
+Código completo do frontend e backend;
+
+Script ou instrução de criação/população do banco (se aplicável).
+
+💡 Observações
+
+Liberdade total de escolha de tema, tecnologias e arquitetura;
+
+Avaliaremos qualidade de código, organização, clareza e criatividade;
+
+O projeto deve rodar localmente ou estar disponível online;
+
+Mostre seu estilo e raciocínio técnico!
+
+Boa sorte e bom desenvolvimento 🚀
